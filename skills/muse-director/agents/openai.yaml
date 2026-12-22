@@ -1,0 +1,4 @@
+interface:
+  display_name: "Muse Director"
+  short_description: "Plan, direct and review video projects with Meta Muse"
+  default_prompt: "Use $muse-director to produce and review a short video with Muse."
